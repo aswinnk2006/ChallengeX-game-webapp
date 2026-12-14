@@ -102,7 +102,7 @@ function Index() {
           <a className="wordmark text-xl font-bold tracking-tight sm:text-2xl" href="#top" aria-label="ChallengeX home">
             Challenge<span className="text-brand-cyan">X</span>
             <span className="ml-2 align-middle text-[10px] font-semibold uppercase tracking-[0.2em] text-muted-foreground sm:text-xs">
-              Randomizer
+              AK
             </span>
           </a>
           <div className="hidden items-center gap-2 rounded-full border border-border/70 bg-card/60 px-3.5 py-2 text-xs font-medium text-muted-foreground shadow-sm backdrop-blur-md sm:flex">
